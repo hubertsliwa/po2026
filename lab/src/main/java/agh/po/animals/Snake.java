@@ -1,11 +1,17 @@
 package agh.po.animals;
 
-public class Snake extends Animal{
-    public Snake(){
-        legs = 0;
-        name = "Ambroży";
+public class Snake extends Animal {
+    public Snake(String name) {
+        super(name, 0);
     }
-    String getDescription() {
-        return "";
+
+    @Override
+    public String getDescription() {
+        return "Wąż o imieniu " + name + " (liczba nóg: " + legs + ")";
+    }
+
+    @Override
+    public void makeSound() {
+        System.out.println(name + ": Sssssss...");
     }
 }
