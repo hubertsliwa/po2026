@@ -5,7 +5,7 @@ public class Main {
         Silnik silnik = new Silnik("Silnik 1.4 75KM", 120, 8000);
         Sprzeglo sprzeglo = new Sprzeglo("Sprzęgło", 8, 900);
         SkrzyniaBiegow skrzynia = new SkrzyniaBiegow("Skrzynia 5b", 45, 3500, sprzeglo);
-        Samochod auto = new Samochod("CB 398CU", "Honda Civic", 180,
+        Samochod auto = new Samochod("CB 1920P", "Honda Civic", 180,
                 silnik, skrzynia, new Pozycja());
 
         System.out.println("Po złożeniu:\n" + auto);

@@ -15,7 +15,9 @@
 <?import javafx.scene.layout.Pane?>
 <?import javafx.scene.layout.VBox?>
 
-<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml">
+<BorderPane  fx:controller="agh.po.symulatorgui.SamochodController"
+        xmlns="http://javafx.com/javafx"
+        xmlns:fx="http://javafx.com/fxml">
 
     <!-- LEWA STRONA: zwijane panele ze statusem i akcjami (w ScrollPane, żeby nic nie było ucięte) -->
     <left>
@@ -40,8 +42,8 @@
                                        GridPane.rowIndex="3" GridPane.columnIndex="1"/>
                         </GridPane>
                         <HBox spacing="8">
-                            <Button fx:id="startButton" text="Włącz"/>
-                            <Button fx:id="stopButton" text="Wyłącz"/>
+                            <Button fx:id="startButton" text="Włącz" onAction="#onStartButton"/>
+                            <Button fx:id="stopButton" text="Wyłącz" onAction="#onStopButton"/>
                         </HBox>
                     </VBox>
                 </TitledPane>
@@ -65,8 +67,8 @@
                                        GridPane.rowIndex="3" GridPane.columnIndex="1"/>
                         </GridPane>
                         <HBox spacing="8">
-                            <Button fx:id="biegUpButton" text="Zwiększ bieg"/>
-                            <Button fx:id="biegDownButton" text="Zmniejsz bieg"/>
+                            <Button fx:id="biegUpButton" text="Zwiększ bieg" onAction="#onGearUpButton"/>
+                            <Button fx:id="biegDownButton" text="Zmniejsz bieg" onAction="#onGearDownButton"/>
                         </HBox>
                     </VBox>
                 </TitledPane>
@@ -90,8 +92,8 @@
                                        GridPane.rowIndex="3" GridPane.columnIndex="1"/>
                         </GridPane>
                         <HBox spacing="8">
-                            <Button fx:id="gazUpButton" text="Dodaj gazu"/>
-                            <Button fx:id="gazDownButton" text="Ujmij gazu"/>
+                            <Button fx:id="gazUpButton" text="Dodaj gazu" onAction="#onGasUpButton"/>
+                            <Button fx:id="gazDownButton" text="Ujmij gazu" onAction="#onGasDownButton"/>
                         </HBox>
                     </VBox>
                 </TitledPane>
@@ -115,8 +117,8 @@
                                        GridPane.rowIndex="3" GridPane.columnIndex="1"/>
                         </GridPane>
                         <HBox spacing="8">
-                            <Button fx:id="sprzegloPressButton" text="Wciśnij"/>
-                            <Button fx:id="sprzegloReleaseButton" text="Zwolnij"/>
+                            <Button fx:id="sprzegloPressButton" text="Wciśnij" onAction="#onClutchPressButton"/>
+                            <Button fx:id="sprzegloReleaseButton" text="Zwolnij" onAction="#onClutchReleaseButton"/>
                         </HBox>
                     </VBox>
                 </TitledPane>
